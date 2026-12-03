@@ -5,7 +5,7 @@
 **Нативный сверхбыстрый клиент для чтения манги, манхвы и вебтунов на Windows и Linux**  
 *Десктопный компаньон с полной синхронизацией с Android-приложением [Kotatsu-Redo](https://github.com/Kotatsu-Redo/Kotatsu-Redo)*
 
-[![Русский](https://img.shields.io/badge/Язык-Русский%20(по%20умолчанию)-2ea44f?style=for-the-badge)](./README.md)
+[![Русский](https://img.shields.io/badge/Язык-Русский%20-2ea44f?style=for-the-badge)](./README.md)
 [![English](https://img.shields.io/badge/Language-English-1f6feb?style=for-the-badge)](./README.en.md)
 
 [![Windows](https://img.shields.io/badge/Windows-x86__64-0078d4?style=flat-square&logo=windows&logoColor=white)](#-установка)
@@ -68,14 +68,9 @@ cd kotatsu-desktop-v0.2.0-linux-x86_64
 
 ---
 
-## 🌐 Встроенные источники (23)
+## 🌐 Поддерживаемые источники (23)
 
-| Категория | Источники |
-| :--- | :--- |
-| **Основные каталоги** | `MangaLib`, `ReManga`, `Senkuro`, `MangaBuff`, `Desu`, `TomiloLib`, `WaManga`, `MangaChan`, `MangaOneLove` |
-| **Семейство Grouple** | `ReadManga`, `Usagi`, `MintManga`, `SelfManga`, `SeiManga` |
-| **Комиксы и прочее** | `Com-X`, `XComic (Russian)`, `Twokinds на русском`, `SlashLib`, **Локальные файлы (`.cbz` / `.zip`)** |
-| **Источники 18+ (откл. по умолчанию)** | `HentaiLib (18+)`, `AllHentai (18+)`, `YaoiChan (18+)`, `Nude-Moon (18+)` |
+`MangaLib`, `ReManga`, `Senkuro`, `MangaBuff`, `Desu`, `TomiloLib`, `WaManga`, `MangaChan`, `MangaOneLove`, `ReadManga`, `Usagi`, `MintManga`, `SelfManga`, `SeiManga`, `Com-X`, `XComic`, `Twokinds`, `SlashLib`, `HentaiLib`, `AllHentai`, `YaoiChan`, `Nude-Moon`
 
 ---
 
