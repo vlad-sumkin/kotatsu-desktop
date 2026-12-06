@@ -36,27 +36,27 @@
 
 ## 📦 Установка
 
-Скачайте нужный пакет на странице [**Releases (`v0.2.0`)**](https://github.com/vlad-sumkin/kotatsu-desktop/releases):
+Скачайте нужный пакет на странице [**Releases (`v0.2.1`)**](https://github.com/vlad-sumkin/kotatsu-desktop/releases):
 
 ### Windows (`x86_64`)
-1. Скачайте **`kotatsu-desktop-v0.2.0-windows-x86_64.zip`**.
+1. Скачайте **`kotatsu-desktop-v0.2.1-windows-x86_64.zip`**.
 2. Распакуйте архив в удобную папку и запустите **`kotatsu-desktop.exe`**.
 
 ### Ubuntu / Debian / Linux Mint (`amd64 .deb`)
 ```bash
-sudo apt install ./kotatsu-desktop_0.2.0_amd64.deb
+sudo apt install ./kotatsu-desktop_0.2.1_amd64.deb
 ```
 *(Поддержка Ubuntu 22.04 LTS / 24.04+ и Debian 12+; все системные зависимости подтянутся автоматически.)*
 
 ### Arch Linux / CachyOS / EndeavourOS (`.pkg.tar.zst`)
 ```bash
-sudo pacman -U kotatsu-desktop-0.2.0-1-x86_64.pkg.tar.zst
+sudo pacman -U kotatsu-desktop-0.2.1-1-x86_64.pkg.tar.zst
 ```
 
 ### Универсальный архив для любого Linux (`.tar.gz`)
 ```bash
-tar -xzf kotatsu-desktop-v0.2.0-linux-x86_64.tar.gz
-cd kotatsu-desktop-v0.2.0-linux-x86_64
+tar -xzf kotatsu-desktop-v0.2.1-linux-x86_64.tar.gz
+cd kotatsu-desktop-v0.2.1-linux-x86_64
 ./install.sh
 ```
 Устанавливает бинарник в `~/.local/bin/kotatsu-desktop`, ярлык `.desktop` и иконку `512×512`.

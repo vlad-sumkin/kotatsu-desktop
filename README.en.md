@@ -36,27 +36,27 @@
 
 ## 📦 Installation
 
-Download the package for your OS from [**Releases (`v0.2.0`)**](https://github.com/vlad-sumkin/kotatsu-desktop/releases):
+Download the package for your OS from [**Releases (`v0.2.1`)**](https://github.com/vlad-sumkin/kotatsu-desktop/releases):
 
 ### Windows (`x86_64`)
-1. Download **`kotatsu-desktop-v0.2.0-windows-x86_64.zip`**.
+1. Download **`kotatsu-desktop-v0.2.1-windows-x86_64.zip`**.
 2. Extract it anywhere and launch **`kotatsu-desktop.exe`**.
 
 ### Ubuntu / Debian / Linux Mint (`amd64 .deb`)
 ```bash
-sudo apt install ./kotatsu-desktop_0.2.0_amd64.deb
+sudo apt install ./kotatsu-desktop_0.2.1_amd64.deb
 ```
 *(Supports Ubuntu 22.04 LTS / 24.04+ and Debian 12+; dependencies are installed automatically.)*
 
 ### Arch Linux / CachyOS / EndeavourOS (`.pkg.tar.zst`)
 ```bash
-sudo pacman -U kotatsu-desktop-0.2.0-1-x86_64.pkg.tar.zst
+sudo pacman -U kotatsu-desktop-0.2.1-1-x86_64.pkg.tar.zst
 ```
 
 ### Universal Linux Archive (`.tar.gz`)
 ```bash
-tar -xzf kotatsu-desktop-v0.2.0-linux-x86_64.tar.gz
-cd kotatsu-desktop-v0.2.0-linux-x86_64
+tar -xzf kotatsu-desktop-v0.2.1-linux-x86_64.tar.gz
+cd kotatsu-desktop-v0.2.1-linux-x86_64
 ./install.sh
 ```
 Installs the binary into `~/.local/bin/kotatsu-desktop` along with the `.desktop` entry and `512×512` icon.
